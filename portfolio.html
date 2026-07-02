@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rashmitha — Portfolio</title>
+  <meta name="description" content="Portfolio of Rashmitha — projects, skills, and contact." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa3b2; --accent:#7c5cff; --glass: rgba(255,255,255,0.04);
+      --radius:14px; --container:1100px; --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter,Segoe UI,Roboto,Arial,sans-serif; background:linear-gradient(180deg,#071023 0%, #081227 60%); color:#e6eef8; -webkit-font-smoothing:antialiased;
+      line-height:1.5; padding:32px 20px;
+      display:flex; justify-content:center;
+    }
+    .wrap{width:100%;max-width:var(--max-width)}
+
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:var(--accent)}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-bottom:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:28px;border-radius:var(--radius);box-shadow:0 6px 30px rgba(2,6,23,0.6);}
+    .hero-intro h1{margin:0;font-size:40px;letter-spacing:-0.02em}
+    .hero-intro p{color:var(--muted);margin-top:10px}
+    .cta{margin-top:18px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:700;margin-right:10px}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .profile{display:flex;flex-direction:column;align-items:center;text-align:center}
+    .avatar{width:160px;height:160px;border-radius:999px;background:linear-gradient(135deg,var(--accent),#2ec4b6);display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:700;color:#071023;box-shadow:0 8px 30px rgba(124,92,255,0.18);}
+    .profile small{display:block;color:var(--muted);margin-top:10px}
+
+    main{display:grid;grid-template-columns:2fr 1fr;gap:28px}
+    section{margin-bottom:18px}
+    h2{font-size:18px;margin:0 0 12px 0}
+
+    .about p{color:var(--muted)}
+
+    .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .project{padding:14px;border-radius:12px;background:var(--glass);border:1px solid rgba(255,255,255,0.02)}
+    .project h3{margin:0;font-size:16px}
+    .project p{margin:8px 0 0;color:var(--muted);font-size:14px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-weight:600;color:var(--muted);font-size:13px}
+
+    .contact .contact-card{display:flex;flex-direction:column;gap:8px}
+    .field{display:flex;flex-direction:column}
+    .field input,.field textarea{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;color:inherit}
+    .field textarea{min-height:110px;resize:vertical}
+    .muted{color:var(--muted);font-size:14px}
+
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      main{grid-template-columns:1fr;}
+      .projects{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div style="width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#2ec4b6);display:flex;align-items:center;justify-content:center;font-weight:800;color:#071023">R</div>
+        <div>
+          <div style="font-weight:700">Rashmitha</div>
+          <div style="font-size:12px;color:var(--muted)">Frontend Developer & Designer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero card">
+      <div class="hero-intro">
+        <h1>Hi, I'm Rashmitha.</h1>
+        <p>I build accessible, responsive user interfaces and delightful experiences.
+        I enjoy turning ideas into clean, well-tested front-end applications.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">See Projects</a>
+          <a class="btn ghost" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="profile">
+        <div class="avatar">R</div>
+        <small>Available for freelance & full-time roles</small>
+      </div>
+    </section>
+
+    <main>
+      <div>
+        <section id="about" class="card about">
+          <h2>About Me</h2>
+          <p>I'm a front-end developer focused on building fast, accessible web experiences. I care about
+          usable design, pragmatic engineering, and delivering value quickly. I work primarily with
+          HTML, CSS, and JavaScript and enjoy learning new tools and patterns.</p>
+          <p class="muted">Based in India · Open to remote work</p>
+        </section>
+
+        <section id="projects" class="card">
+          <h2>Selected Projects</h2>
+          <div class="projects">
+            <article class="project">
+              <h3>Portfolio Site</h3>
+              <p>A personal portfolio built with semantic HTML and modern CSS, responsive across devices.</p>
+            </article>
+            <article class="project">
+              <h3>Task Manager</h3>
+              <p>A lightweight task manager with drag-and-drop and local persistence (vanilla JS).</p>
+            </article>
+            <article class="project">
+              <h3>E‑commerce UI</h3>
+              <p>Product listing and checkout prototypes with emphasis on accessibility and performance.</p>
+            </article>
+            <article class="project">
+              <h3>Design System</h3>
+              <p>Reusable component library and tokens for consistent cross-project design.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="skills" class="card">
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Responsive Design</span>
+            <span class="skill">Accessibility (a11y)</span>
+            <span class="skill">Figma</span>
+            <span class="skill">React</span>
+          </div>
+        </section>
+      </div>
+
+      <aside>
+        <section id="contact" class="card contact">
+          <h2>Contact</h2>
+          <div class="contact-card">
+            <div class="muted">Want to work together? Send a message or email me.</div>
+            <div class="field"><label class="muted">Email</label><a href="mailto:hello@example.com" style="color:var(--accent);text-decoration:none;font-weight:700">hello@example.com</a></div>
+            <div class="field">
+              <label class="muted">Message</label>
+              <textarea placeholder="Hi Rashmitha — I'd like to talk about..."></textarea>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <a class="btn" href="mailto:hello@example.com">Email Me</a>
+              <a class="btn ghost" href="#">Download CV</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Notes</h2>
+          <p class="muted">This single-file portfolio is fully editable — replace text, colors, and links to personalize.</p>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Rashmitha — Built with care.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
